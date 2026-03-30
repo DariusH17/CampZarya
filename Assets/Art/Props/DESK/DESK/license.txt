@@ -1,0 +1,11 @@
+Model Information:
+* title:	School Desk
+* source:	https://sketchfab.com/3d-models/school-desk-b05c334ecf3340ef9c3cb4ebf43d7122
+* author:	Furniture-craft (https://sketchfab.com/Furniture-craft)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "School Desk" (https://sketchfab.com/3d-models/school-desk-b05c334ecf3340ef9c3cb4ebf43d7122) by Furniture-craft (https://sketchfab.com/Furniture-craft) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
